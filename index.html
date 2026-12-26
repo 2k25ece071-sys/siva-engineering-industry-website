@@ -4,228 +4,240 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="Siva Engineering Industries, Salem, Tamil Nadu. Industrial Washing Machines, Hydro Extractors and Industrial Dryers.">
-
-<meta name="keywords" content="Industrial Washing Machine Manufacturers Salem, Industrial Laundry Equipment, Hydro Extractor, Industrial Dryer, Tamil Nadu">
-
-<title>Siva Engineering Industries | Industrial Laundry Machinery</title>
+<title>SIVA Engineering Industries | Dyeing & Laundry Equipment</title>
+<meta name="description" content="SIVA Engineering Industries, Salem, Tamil Nadu. Manufacturers of industrial washing machines, hydro extractors, tumble dryers, vacuum tables and hot water boilers.">
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+:root{
+  --blue:#064a9b;
+  --deep:#062653;
+  --light:#edf6ff;
+  --gold:#f4c928;
+  --white:#fff;
+  --text:#172b45;
+  --grey:#64748b;
 }
-
-html { scroll-behavior: smooth; }
-
-body {
-  font-family: Arial, sans-serif;
-  background: #f5f6f8;
-  color: #182437;
-  line-height: 1.6;
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  line-height:1.65;
+  background:white;
 }
-
-header {
-  background: #101e33;
-  color: white;
-  padding: 20px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
+a{text-decoration:none;color:inherit}
+.container{width:92%;max-width:1180px;margin:auto}
+header{
+  background:white;
+  position:sticky;top:0;z-index:100;
+  box-shadow:0 3px 18px #06265318;
 }
-
-.logo {
-  font-size: 23px;
-  font-weight: bold;
-  color: #e5b85c;
+.nav{
+  display:flex;justify-content:space-between;
+  align-items:center;min-height:78px;gap:15px;
 }
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 0 10px;
-  font-size: 14px;
+.logo{display:flex;align-items:center;gap:12px}
+.logo-mark{
+  color:var(--blue);font-weight:900;
+  font-size:35px;letter-spacing:-2px;
 }
-
-nav a:hover { color: #e5b85c; }
-
-.hero {
-  background: linear-gradient(120deg, #101e33, #263e5e);
-  color: white;
-  padding: 100px 8%;
-  text-align: center;
+.logo-text strong{display:block;color:var(--deep);font-size:15px}
+.logo-text small{font-size:10px;color:var(--grey);letter-spacing:1.5px}
+nav{display:flex;align-items:center;gap:23px}
+nav a{font-size:13px;font-weight:bold;color:var(--deep)}
+nav a:hover{color:#d29d00}
+.menu{
+  display:none;border:0;background:var(--blue);
+  color:white;padding:9px 13px;font-size:22px;border-radius:4px;
 }
-
-.hero h1 {
-  font-size: clamp(32px, 5vw, 52px);
-  margin-bottom: 18px;
+.btn{
+  display:inline-block;background:var(--gold);
+  color:var(--deep);font-weight:bold;
+  padding:13px 21px;border-radius:4px;
 }
-
-.hero h1 span { color: #e5b85c; }
-
-.hero p {
-  max-width: 700px;
-  margin: 0 auto 28px;
-  color: #e0e6ed;
+.btn-blue{background:var(--blue);color:white}
+.hero{
+  color:white;
+  background:linear-gradient(110deg,#041e43f5,#0752a8e8),
+  url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1800&q=85') center/cover;
+  padding:105px 0;
 }
-
-.btn {
-  display: inline-block;
-  background: #d9a940;
-  color: #101e33;
-  padding: 13px 25px;
-  border-radius: 5px;
-  text-decoration: none;
-  font-weight: bold;
+.hero-content{max-width:760px}
+.eyebrow{
+  color:var(--gold);font-size:12px;
+  letter-spacing:3px;font-weight:bold;
 }
-
-.btn:hover { background: #f0c76f; }
-
-section { padding: 65px 8%; }
-
-.heading {
-  text-align: center;
-  margin-bottom: 35px;
+.hero h1{
+  font-size:clamp(38px,6vw,66px);
+  line-height:1.12;margin:20px 0;
 }
-
-.heading h2 {
-  font-size: 30px;
-  color: #14243a;
+.hero p{font-size:17px;color:#e2edfb;max-width:650px;margin-bottom:30px}
+.hero .btn{margin:5px 8px 5px 0}
+.hero .secondary{
+  display:inline-block;border:1px solid white;
+  padding:12px 20px;border-radius:4px;font-weight:bold;
 }
-
-.heading p {
-  color: #687587;
-  margin-top: 8px;
+.trust{background:var(--gold);padding:17px 0}
+.trust-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  text-align:center;gap:15px;font-size:14px;
+  font-weight:bold;color:var(--deep);
 }
-
-.products {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 24px;
+section{padding:78px 0}
+.heading{text-align:center;max-width:730px;margin:0 auto 40px}
+.heading h2{font-size:34px;color:var(--deep);line-height:1.2;margin:10px 0}
+.heading p{color:var(--grey)}
+.products{background:var(--light)}
+.product-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
 }
-
-.card {
-  background: white;
-  border-radius: 10px;
-  overflow: hidden;
-  box-shadow: 0 4px 18px #18243712;
-  padding: 25px;
+.card{
+  background:white;border:1px solid #dce8f4;
+  border-radius:8px;overflow:hidden;
+  box-shadow:0 8px 25px #0626530b;
+  transition:.25s;
 }
-
-.machine {
-  height: 155px;
-  background: linear-gradient(145deg, #e8edf2, #cbd5df);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 55px;
-  border-radius: 7px;
-  margin-bottom: 20px;
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px #06265320}
+.product-image{
+  height:215px;background:linear-gradient(140deg,#e3f1ff,#fff);
+  display:flex;align-items:center;justify-content:center;
+  border-bottom:1px solid #dce8f4;
+  padding:15px;
 }
-
-.card h3 {
-  color: #14243a;
-  margin-bottom: 10px;
+.machine{
+  width:125px;height:125px;border:8px solid #a9bdcf;
+  border-radius:12px;background:linear-gradient(135deg,#fff,#c8d9e8);
+  position:relative;box-shadow:8px 10px 20px #06265320;
 }
-
-.card p {
-  color: #657286;
-  font-size: 14px;
+.machine:before{
+  content:"";position:absolute;left:22px;top:27px;
+  width:65px;height:65px;border-radius:50%;
+  border:8px solid var(--blue);
+  background:linear-gradient(135deg,#c8e8ff,#477fa9);
 }
-
-.capacities {
-  margin: 15px 0;
-  color: #253d5b;
-  font-weight: bold;
-  font-size: 14px;
+.machine:after{
+  content:"SIVA";position:absolute;left:37px;top:4px;
+  font-weight:900;font-size:12px;color:var(--blue);
 }
-
-.card a {
-  display: inline-block;
-  color: #a77919;
-  font-weight: bold;
-  text-decoration: none;
-  margin-top: 12px;
+.card-body{padding:23px}
+.card h3{font-size:20px;color:var(--deep);margin-bottom:8px}
+.card p{font-size:14px;color:var(--grey);min-height:55px}
+.model-list{display:flex;flex-wrap:wrap;gap:7px;margin:17px 0}
+.model-list span{
+  background:#eaf2fc;color:var(--blue);
+  padding:5px 9px;border-radius:3px;font-size:12px;font-weight:bold;
 }
-
-.about { background: white; }
-
-.about-content {
-  max-width: 850px;
-  margin: auto;
-  text-align: center;
+.spec-link{
+  display:inline-block;color:var(--blue);
+  font-weight:bold;font-size:14px;margin-top:8px;
 }
-
-.about-content p {
-  color: #59677a;
-  margin-top: 15px;
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  align-items:center;gap:45px;
 }
-
-.advantages {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 18px;
-  margin-top: 30px;
+.about-image{
+  background:linear-gradient(135deg,var(--deep),var(--blue));
+  color:white;padding:45px;border-radius:8px;
+  text-align:center;min-height:300px;
+  display:flex;flex-direction:column;justify-content:center;
 }
-
-.advantage {
-  background: #f1f4f7;
-  padding: 20px;
-  border-radius: 8px;
-  text-align: center;
+.about-image .big{font-size:48px;font-weight:900;color:var(--gold)}
+.about-image h3{font-size:24px;margin:8px 0}
+.about-copy h2{font-size:34px;color:var(--deep);line-height:1.2;margin:12px 0 18px}
+.about-copy p{color:var(--grey);margin-bottom:14px}
+.points{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:12px;margin-top:22px;
 }
-
-.contact {
-  background: #14243a;
-  color: white;
-  text-align: center;
+.points div{
+  background:var(--light);padding:13px;
+  border-left:3px solid var(--gold);font-weight:bold;font-size:13px;
 }
-
-.contact .heading h2 { color: white; }
-
-.contact .heading p {
-  color: #d5deea;
+.specs{background:#f7faff}
+.table-wrap{overflow-x:auto;background:white;border:1px solid #dce8f4;border-radius:7px;margin:25px 0}
+table{width:100%;border-collapse:collapse;min-width:570px;font-size:13px}
+th{background:var(--blue);color:white;padding:13px;text-align:left}
+td{padding:12px;border-bottom:1px solid #e6edf5}
+tr:nth-child(even){background:#f0f6fd}
+.note{font-size:12px;color:var(--grey);margin-top:8px}
+.services{background:var(--deep);color:white}
+.services .heading h2{color:white}
+.services .heading p{color:#c9d7e8}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service{
+  padding:26px;border:1px solid #ffffff30;
+  background:#ffffff09;border-radius:6px;
 }
-
-.contact p {
-  margin: 12px 0;
+.service b{color:var(--gold);font-size:28px}
+.service h3{margin:10px 0}
+.service p{color:#c9d7e8;font-size:14px}
+.applications{background:white}
+.application-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:13px;
 }
-
-footer {
-  background: #0b1728;
-  color: #bfc8d4;
-  text-align: center;
-  padding: 23px;
-  font-size: 13px;
+.application{
+  background:var(--light);padding:20px;
+  text-align:center;border-radius:6px;
+  color:var(--deep);font-weight:bold;
 }
-
-.whatsapp {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  background: #20b96a;
-  color: white;
-  padding: 13px 18px;
-  border-radius: 30px;
-  text-decoration: none;
-  font-weight: bold;
-  box-shadow: 0 3px 12px #0003;
+.contact{background:var(--light)}
+.contact-grid{
+  display:grid;grid-template-columns:.9fr 1.1fr;gap:25px;
 }
-
-@media(max-width:600px) {
-  header {
-    justify-content: center;
-    text-align: center;
-  }
-
-  nav { line-height: 2.5; }
-
-  .hero { padding: 65px 6%; }
-
-  section { padding: 50px 6%; }
+.contact-info{
+  background:var(--deep);color:white;padding:32px;border-radius:7px;
+}
+.contact-info h2{font-size:29px;margin:10px 0}
+.contact-info p{color:#d4e0ee;margin:12px 0}
+.contact-line{
+  padding:14px 0;border-top:1px solid #ffffff28;font-size:14px;
+}
+.contact-info a{color:var(--gold)}
+form{
+  background:white;padding:30px;border-radius:7px;
+  box-shadow:0 7px 25px #06265310;
+}
+form h3{font-size:23px;color:var(--deep);margin-bottom:20px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.field{margin-bottom:13px}
+label{display:block;font-weight:bold;font-size:13px;margin-bottom:6px}
+input,select,textarea{
+  width:100%;padding:13px;border:1px solid #d5e0eb;
+  border-radius:4px;font:inherit;font-size:14px;
+}
+textarea{min-height:105px;resize:vertical}
+.full{grid-column:1/-1}
+.submit{
+  width:100%;border:0;font-size:15px;
+  padding:15px;cursor:pointer;
+}
+footer{background:#03172f;color:white;padding:35px 0}
+.footer-row{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
+footer p{color:#b8c9db;font-size:13px;margin-top:8px}
+footer .logo-mark{color:var(--gold)}
+.whatsapp{
+  position:fixed;right:18px;bottom:18px;z-index:90;
+  background:#18ae59;color:white;border-radius:40px;
+  padding:14px 20px;font-weight:bold;
+  box-shadow:0 5px 20px #0003;
+}
+@media(max-width:850px){
+ nav{display:none;position:absolute;top:78px;left:0;width:100%;
+ background:white;padding:22px;flex-direction:column;align-items:flex-start}
+ nav.open{display:flex}
+ .menu{display:block}
+ .product-grid{grid-template-columns:1fr 1fr}
+ .about-grid,.contact-grid{grid-template-columns:1fr}
+}
+@media(max-width:570px){
+ .hero{padding:75px 0}
+ .trust-grid{grid-template-columns:1fr}
+ .product-grid,.service-grid{grid-template-columns:1fr}
+ .application-grid{grid-template-columns:1fr 1fr}
+ .form-grid{grid-template-columns:1fr}
+ .full{grid-column:auto}
+ section{padding:58px 0}
+ .about-image{padding:28px}
 }
 </style>
 </head>
@@ -233,156 +245,439 @@ footer {
 <body>
 
 <header>
-  <div class="logo">SIVA ENGINEERING INDUSTRIES</div>
+ <div class="container nav">
+  <a class="logo" href="#home">
+   <span class="logo-mark">SIVA</span>
+   <span class="logo-text">
+    <strong>ENGINEERING INDUSTRIES</strong>
+    <small>DYEING & LAUNDRY EQUIPMENT</small>
+   </span>
+  </a>
+
+  <button class="menu" aria-label="Menu"
+   onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
 
   <nav>
-    <a href="#home">Home</a>
-    <a href="#products">Products</a>
-    <a href="#about">About Us</a>
-    <a href="#contact">Contact</a>
+   <a href="#home">HOME</a>
+   <a href="#products">PRODUCTS</a>
+   <a href="#about">ABOUT</a>
+   <a href="#specifications">SPECIFICATIONS</a>
+   <a href="#contact">CONTACT</a>
   </nav>
+
+  <a class="btn btn-blue" href="#contact">GET A QUOTE</a>
+ </div>
 </header>
 
+<main>
+
 <section class="hero" id="home">
-  <h1>Industrial Laundry <span>Machinery</span></h1>
-
+ <div class="container hero-content">
+  <div class="eyebrow">SMART MACHINERY FOR A CLEANER TOMORROW</div>
+  <h1>Industrial Dyeing & Laundry Equipment</h1>
   <p>
-    Industrial Washing Machines, Hydro Extractors
-    and Dryers for commercial and industrial
-    laundry requirements.
+   Engineering industrial laundry solutions with washing machines,
+   hydro extractors, tumble dryers and specialised equipment.
+   Designed for commercial and industrial applications.
   </p>
-
-  <a class="btn" href="#products">Explore Our Products</a>
+  <a class="btn" href="#products">EXPLORE PRODUCTS</a>
+  <a class="secondary" href="#contact">REQUEST A QUOTATION</a>
+ </div>
 </section>
 
-<section id="products">
+<div class="trust">
+ <div class="container trust-grid">
+  <div>QUALITY & PERFORMANCE</div>
+  <div>INDUSTRIAL MACHINERY</div>
+  <div>MANUFACTURING & SERVICE</div>
+ </div>
+</div>
 
+<section class="products" id="products">
+ <div class="container">
   <div class="heading">
-    <h2>Our Products</h2>
-    <p>Industrial laundry equipment for different capacity requirements.</p>
+   <div class="eyebrow">OUR PRODUCT RANGE</div>
+   <h2>Industrial Machinery Catalogue</h2>
+   <p>Explore our range of industrial laundry and dyeing equipment.
+   Contact our team for model selection and quotations.</p>
   </div>
 
-  <div class="products">
+  <div class="product-grid">
 
-    <div class="card">
-      <div class="machine">⚙️</div>
-      <h3>Industrial Washing Machine</h3>
-      <p>
-        Industrial washing solutions for
-        commercial laundry operations.
-      </p>
-      <div class="capacities">
-        25 KG | 40 KG | 50 KG<br>
-        100 KG | 150 KG
-      </div>
-      <a href="#contact">Enquire Now →</a>
+   <article class="card">
+    <div class="product-image"><div class="machine"></div></div>
+    <div class="card-body">
+     <h3>Industrial Washing Machine</h3>
+     <p>Front and side loading industrial washing equipment.
+     Stainless steel drum options and industrial drive systems.</p>
+     <div class="model-list">
+      <span>SWW-25</span><span>SWW-40</span><span>SWW-50</span>
+      <span>SWW-100</span><span>SWW-150</span>
+     </div>
+     <a class="spec-link" href="#specifications"
+      onclick="selectProduct('Industrial Washing Machine')">VIEW SPECIFICATIONS →</a>
+     <br><a class="btn btn-blue" href="#contact"
+      onclick="selectProduct('Industrial Washing Machine')">REQUEST A QUOTE</a>
     </div>
+   </article>
 
-    <div class="card">
-      <div class="machine">🔩</div>
-      <h3>Hydro Extractor</h3>
-      <p>
-        Industrial equipment designed for
-        moisture extraction after washing.
-      </p>
-      <div class="capacities">
-        17 KG | 20 KG | 24 KG<br>
-        28 KG | 30 KG
-      </div>
-      <a href="#contact">Enquire Now →</a>
+   <article class="card">
+    <div class="product-image"><div class="machine"></div></div>
+    <div class="card-body">
+     <h3>Hydro Extractor / Centrifuge</h3>
+     <p>Industrial water extraction equipment for laundry and textile applications.</p>
+     <div class="model-list">
+      <span>SHE-17</span><span>SHE-20</span><span>SHE-24</span>
+      <span>SHE-30</span><span>SHE-36</span><span>SHE-42</span><span>SHE-48</span>
+     </div>
+     <a class="spec-link" href="#specifications"
+      onclick="selectProduct('Hydro Extractor')">VIEW SPECIFICATIONS →</a>
+     <br><a class="btn btn-blue" href="#contact"
+      onclick="selectProduct('Hydro Extractor')">REQUEST A QUOTE</a>
     </div>
+   </article>
 
-    <div class="card">
-      <div class="machine">🏭</div>
-      <h3>Industrial Dryer</h3>
-      <p>
-        Industrial drying equipment for
-        commercial laundry applications.
-      </p>
-      <div class="capacities">
-        25 KG | 40 KG | 50 KG<br>
-        60 KG | 100 KG | 150 KG
-      </div>
-      <a href="#contact">Enquire Now →</a>
+   <article class="card">
+    <div class="product-image"><div class="machine"></div></div>
+    <div class="card-body">
+     <h3>Industrial Tumble Dryer</h3>
+     <p>Industrial drying equipment with drum, blower and heating arrangements.</p>
+     <div class="model-list">
+      <span>STD-25</span><span>STD-50</span><span>STD-100</span>
+     </div>
+     <a class="spec-link" href="#specifications"
+      onclick="selectProduct('Industrial Tumble Dryer')">VIEW SPECIFICATIONS →</a>
+     <br><a class="btn btn-blue" href="#contact"
+      onclick="selectProduct('Industrial Tumble Dryer')">REQUEST A QUOTE</a>
     </div>
+   </article>
+
+   <article class="card">
+    <div class="product-image"><div class="machine"></div></div>
+    <div class="card-body">
+     <h3>Vacuum Table</h3>
+     <p>Vacuum suction table for garment finishing and fabric ironing applications.</p>
+     <div class="model-list">
+      <span>3 × 4</span><span>4 × 5</span>
+     </div>
+     <a class="btn btn-blue" href="#contact"
+      onclick="selectProduct('Vacuum Table')">REQUEST A QUOTE</a>
+    </div>
+   </article>
+
+   <article class="card">
+    <div class="product-image"><div class="machine"></div></div>
+    <div class="card-body">
+     <h3>Hot Water Boiler</h3>
+     <p>Firewood hot water boiler with heavy-duty MS body construction.</p>
+     <div class="model-list">
+      <span>500 L</span><span>750 L</span><span>1000 L</span>
+      <span>1500 L</span><span>2000 L</span>
+     </div>
+     <a class="btn btn-blue" href="#contact"
+      onclick="selectProduct('Hot Water Boiler')">REQUEST A QUOTE</a>
+    </div>
+   </article>
+
+   <article class="card">
+    <div class="product-image"><div class="machine"></div></div>
+    <div class="card-body">
+     <h3>Other Laundry Equipment</h3>
+     <p>Contact our team for additional dyeing, laundry and industrial machinery requirements.</p>
+     <div class="model-list"><span>Custom Requirements</span></div>
+     <a class="btn btn-blue" href="#contact"
+      onclick="selectProduct('Other Laundry Equipment')">SEND ENQUIRY</a>
+    </div>
+   </article>
 
   </div>
+ </div>
 </section>
 
-<section class="about" id="about">
-
-  <div class="about-content">
-
-    <div class="heading">
-      <h2>About Siva Engineering Industries</h2>
-    </div>
-
-    <p>
-      Siva Engineering Industries is based in
-      Salem, Tamil Nadu, India. We focus on
-      industrial laundry machinery, including
-      industrial washing machines, hydro
-      extractors and dryers.
-    </p>
-
-    <p>
-      Our objective is to provide practical
-      machinery solutions for commercial and
-      industrial laundry requirements.
-    </p>
-
-    <div class="advantages">
-
-      <div class="advantage">
-        <h3>Industrial</h3>
-        <p>Machinery Solutions</p>
-      </div>
-
-      <div class="advantage">
-        <h3>Multiple Capacities</h3>
-        <p>Equipment Options</p>
-      </div>
-
-      <div class="advantage">
-        <h3>Customer Support</h3>
-        <p>Enquiry and Assistance</p>
-      </div>
-
-    </div>
+<section id="about">
+ <div class="container about-grid">
+  <div class="about-image">
+   <div class="big">SIVA</div>
+   <h3>Engineering Industries</h3>
+   <p>Dyeing & Laundry Equipment</p>
+   <p style="color:#f4c928;margin-top:15px">
+    QUALITY | PERFORMANCE | DURABILITY
+   </p>
   </div>
+
+  <div class="about-copy">
+   <div class="eyebrow">ABOUT OUR COMPANY</div>
+   <h2>Your Industrial Laundry Machinery Partner</h2>
+   <p>
+    SIVA Engineering Industries is based in Omalur, Salem,
+    Tamil Nadu, specialising in dyeing and laundry equipment.
+   </p>
+   <p>
+    Our product range includes industrial washing machines,
+    hydro extractors, tumble dryers, vacuum tables and hot
+    water boilers for commercial and industrial applications.
+   </p>
+   <p>
+    We work with customers to understand their machinery,
+    capacity and operational requirements.
+   </p>
+   <div class="points">
+    <div>✓ Machinery Manufacturing</div>
+    <div>✓ Installation Support</div>
+    <div>✓ Semi-Automatic Options</div>
+    <div>✓ Fully Automatic Options</div>
+    <div>✓ Industrial Applications</div>
+    <div>✓ Service Support</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="specs" id="specifications">
+ <div class="container">
+  <div class="heading">
+   <div class="eyebrow">PRODUCT INFORMATION</div>
+   <h2>Selected Catalogue Specifications</h2>
+   <p>Technical information transcribed from the supplied SIVA catalogue.
+   Contact us to confirm the latest configuration for your order.</p>
+  </div>
+
+  <h3>Industrial Washing Machines</h3>
+  <div class="table-wrap">
+   <table>
+    <tr><th>Model</th><th>Wet Capacity</th><th>Motor HP</th><th>Drum Diameter / Height</th></tr>
+    <tr><td>SWW-25</td><td>25 kg</td><td>1</td><td>700 / 500 mm</td></tr>
+    <tr><td>SWW-40</td><td>40 kg</td><td>1.5</td><td>750 / 900 mm</td></tr>
+    <tr><td>SWW-50</td><td>50 kg</td><td>2</td><td>800 / 1000 mm</td></tr>
+    <tr><td>SWW-100</td><td>100 kg</td><td>3</td><td>900 / 1250 mm</td></tr>
+    <tr><td>SWW-150</td><td>150 kg</td><td>5</td><td>1000 / 1400 mm</td></tr>
+   </table>
+  </div>
+
+  <h3>Industrial Tumble Dryers</h3>
+  <div class="table-wrap">
+   <table>
+    <tr><th>Model</th><th>Capacity</th><th>Basket Dimension</th><th>Basket Speed</th><th>Drive Motor</th><th>Blower</th><th>Heater</th></tr>
+    <tr><td>STD-25</td><td>25 kg</td><td>750 dia × 525 L</td><td>36 RPM</td><td>1 HP</td><td>1 HP</td><td>12 kW</td></tr>
+    <tr><td>STD-50</td><td>50 kg</td><td>900 dia × 700 L</td><td>36 RPM</td><td>1 HP</td><td>1 HP</td><td>18 kW</td></tr>
+    <tr><td>STD-100</td><td>100 kg</td><td>1200 dia × 970 L</td><td>36 RPM</td><td>2 HP</td><td>2 HP</td><td>24 kW</td></tr>
+   </table>
+  </div>
+
+  <h3>Hydro Extractors</h3>
+  <div class="table-wrap">
+   <table>
+    <tr><th>Model</th><th>Inner Drum Diameter</th><th>Drum Height</th><th>RPM</th><th>Motor HP</th></tr>
+    <tr><td>SHE-17</td><td>430 mm</td><td>360 mm</td><td>1080</td><td>1</td></tr>
+    <tr><td>SHE-20</td><td>500 mm</td><td>350 mm</td><td>1080</td><td>2</td></tr>
+    <tr><td>SHE-24</td><td>600 mm</td><td>350 mm</td><td>1080</td><td>3</td></tr>
+    <tr><td>SHE-30</td><td>750 mm</td><td>350 mm</td><td>1080</td><td>5</td></tr>
+    <tr><td>SHE-36</td><td>900 mm</td><td>450 mm</td><td>785</td><td>5 / 7.5</td></tr>
+    <tr><td>SHE-42</td><td>1000 mm</td><td>450 mm</td><td>785</td><td>7.5</td></tr>
+    <tr><td>SHE-48</td><td>1200 mm</td><td>450 mm</td><td>775</td><td>10</td></tr>
+   </table>
+  </div>
+  <p class="note">
+   Note: The supplied catalogue pages show differing hydro extractor
+   capacity figures and differing 25 kg dryer model labels.
+   These disputed details are intentionally not published as confirmed
+   specifications. Please confirm the latest model data before quotation.
+  </p>
+ </div>
+</section>
+
+<section class="services">
+ <div class="container">
+  <div class="heading">
+   <div class="eyebrow">OUR COMMITMENT</div>
+   <h2>From Requirement to Installation</h2>
+   <p>Machinery solutions and support for commercial and industrial customers.</p>
+  </div>
+  <div class="service-grid">
+   <div class="service">
+    <b>01</b><h3>Understand Requirements</h3>
+    <p>Discuss machine type, capacity, quantity and automation needs.</p>
+   </div>
+   <div class="service">
+    <b>02</b><h3>Manufacturing</h3>
+    <p>Manufacture equipment according to agreed machine specifications.</p>
+   </div>
+   <div class="service">
+    <b>03</b><h3>Installation & Service</h3>
+    <p>Coordinate machinery installation and service support.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="applications">
+ <div class="container">
+  <div class="heading">
+   <div class="eyebrow">INDUSTRIES WE SERVE</div>
+   <h2>Equipment for Multiple Applications</h2>
+   <p>Our machinery range is relevant to a variety of laundry and industrial operations.</p>
+  </div>
+  <div class="application-grid">
+   <div class="application">Hotels</div>
+   <div class="application">Hospitals</div>
+   <div class="application">Commercial Laundries</div>
+   <div class="application">Dry Cleaners</div>
+   <div class="application">Hostels</div>
+   <div class="application">Textile Industries</div>
+   <div class="application">Garment Exporters</div>
+   <div class="application">Factories</div>
+   <div class="application">Apartments</div>
+   <div class="application">Pharmaceutical Industries</div>
+   <div class="application">Food Industries</div>
+   <div class="application">Chemical Industries</div>
+  </div>
+ </div>
 </section>
 
 <section class="contact" id="contact">
-
+ <div class="container">
   <div class="heading">
-    <h2>Contact Us</h2>
-    <p>
-      Looking for industrial laundry machinery?
-      Contact us for product details and quotations.
-    </p>
+   <div class="eyebrow">CONTACT SIVA</div>
+   <h2>Request Your Machinery Quotation</h2>
+   <p>Tell us what you need. Our team can discuss your machine requirements.</p>
   </div>
 
-  <p><strong>SIVA ENGINEERING INDUSTRIES</strong></p>
-  <p>Omalur, Salem, Tamil Nadu, India</p>
+  <div class="contact-grid">
+   <div class="contact-info">
+    <div class="eyebrow">SIVA ENGINEERING INDUSTRIES</div>
+    <h2>Let's Discuss Your Requirement</h2>
+    <p>Dyeing & Laundry Equipment Manufacturer</p>
+    <div class="contact-line">
+     <strong>Address</strong><br>
+     D.No. 2,3,105/3-E-2, Salem Dharmapuri Highways,<br>
+     MRP Muthu Mahal Opp, Kottamettupatty,<br>
+     Omalur-Tk, Salem - 636455.
+    </div>
+    <div class="contact-line">
+     <strong>Contact Numbers</strong><br>
+     <a href="tel:+919842711054">98427 11054</a><br>
+     <a href="tel:+919688239844">96882 39844</a><br>
+     <a href="tel:+917305213653">73052 13653</a>
+    </div>
+    <div class="contact-line">
+     <strong>Enquiries</strong><br>All India
+    </div>
+   </div>
 
-  <a class="btn"
-     href="https://wa.me/917305213653?text=Hello%20Siva%20Engineering%20Industries%2C%20I%20need%20details%20about%20your%20industrial%20machinery."
-     target="_blank">
-     Enquire on WhatsApp
-  </a>
-
+   <form id="enquiryForm">
+    <h3>Send Your Enquiry</h3>
+    <div class="form-grid">
+     <div class="field">
+      <label for="customer">Your Name *</label>
+      <input id="customer" required placeholder="Enter your name">
+     </div>
+     <div class="field">
+      <label for="mobile">Mobile Number *</label>
+      <input id="mobile" required type="tel" placeholder="Your mobile number">
+     </div>
+     <div class="field">
+      <label for="product">Machine Required *</label>
+      <select id="product" required>
+       <option value="">Select a machine</option>
+       <option>Industrial Washing Machine</option>
+       <option>Hydro Extractor</option>
+       <option>Industrial Tumble Dryer</option>
+       <option>Vacuum Table</option>
+       <option>Hot Water Boiler</option>
+       <option>Other Laundry Equipment</option>
+       <option>Complete Laundry Setup</option>
+      </select>
+     </div>
+     <div class="field">
+      <label for="capacity">Capacity / Model</label>
+      <input id="capacity" placeholder="Example: 50 kg / SWW-50">
+     </div>
+     <div class="field">
+      <label for="quantity">Quantity</label>
+      <input id="quantity" type="number" min="1" placeholder="Number of machines">
+     </div>
+     <div class="field">
+      <label for="location">Your City / State</label>
+      <input id="location" placeholder="Your location">
+     </div>
+     <div class="field full">
+      <label for="details">Additional Requirements</label>
+      <textarea id="details" placeholder="Tell us about your requirement..."></textarea>
+     </div>
+     <div class="field full">
+      <button class="btn submit" type="submit">
+       SEND ENQUIRY ON WHATSAPP →
+      </button>
+     </div>
+    </div>
+   </form>
+  </div>
+ </div>
 </section>
+</main>
 
 <footer>
-  <p>© 2026 Siva Engineering Industries. All Rights Reserved.</p>
-  <p>Industrial Laundry Machinery | Salem, Tamil Nadu, India</p>
+ <div class="container footer-row">
+  <div>
+   <div class="logo">
+    <span class="logo-mark">SIVA</span>
+    <span class="logo-text">
+     <strong style="color:white">ENGINEERING INDUSTRIES</strong>
+     <small style="color:#b8c9db">DYEING & LAUNDRY EQUIPMENT</small>
+    </span>
+   </div>
+   <p>Industrial machinery for a cleaner tomorrow.</p>
+  </div>
+  <div>
+   <strong>Salem, Tamil Nadu, India</strong>
+   <p>© <span id="year"></span> SIVA Engineering Industries. All rights reserved.</p>
+  </div>
+ </div>
 </footer>
 
-<a class="whatsapp"
-   href="https://wa.me/917305213653"
-   target="_blank">
-   WhatsApp Us
-</a>
+<a class="whatsapp" href="https://wa.me/919842711054"
+ target="_blank" rel="noopener">WhatsApp Us</a>
+
+<script>
+function selectProduct(name){
+ document.getElementById("product").value=name;
+}
+
+document.querySelectorAll("nav a").forEach(function(link){
+ link.addEventListener("click",function(){
+  document.querySelector("nav").classList.remove("open");
+ });
+});
+
+document.getElementById("enquiryForm").addEventListener("submit",function(e){
+ e.preventDefault();
+
+ const name=document.getElementById("customer").value.trim();
+ const mobile=document.getElementById("mobile").value.trim();
+ const product=document.getElementById("product").value;
+ const capacity=document.getElementById("capacity").value;
+ const quantity=document.getElementById("quantity").value;
+ const location=document.getElementById("location").value;
+ const details=document.getElementById("details").value;
+
+ const message=
+ "SIVA ENGINEERING INDUSTRIES - WEBSITE ENQUIRY\n\n"+
+ "Name: "+name+"\n"+
+ "Customer Mobile: "+mobile+"\n"+
+ "Machine: "+product+"\n"+
+ "Capacity / Model: "+(capacity||"Not specified")+"\n"+
+ "Quantity: "+(quantity||"Not specified")+"\n"+
+ "Location: "+(location||"Not specified")+"\n"+
+ "Additional Requirements: "+(details||"Not specified");
+
+ window.open(
+  "https://wa.me/917305213653?text="+encodeURIComponent(message),
+  "_blank"
+ );
+});
+
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
 
 </body>
 </html>
